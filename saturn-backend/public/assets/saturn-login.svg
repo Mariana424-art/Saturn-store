@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" fill="none">
+<defs>
+ <radialGradient id="space" cx="0" cy="0" r="1" gradientTransform="matrix(1390 720 -890 1720 440 360)" gradientUnits="userSpaceOnUse"><stop stop-color="#180a38"/><stop offset=".48" stop-color="#09051b"/><stop offset="1" stop-color="#03030a"/></radialGradient>
+ <radialGradient id="nebula" cx="0" cy="0" r="1" gradientTransform="matrix(690 0 0 310 608 744)" gradientUnits="userSpaceOnUse"><stop stop-color="#a629ff" stop-opacity=".68"/><stop offset=".43" stop-color="#5922df" stop-opacity=".32"/><stop offset="1" stop-color="#170a3e" stop-opacity="0"/></radialGradient>
+ <radialGradient id="p" cx="0" cy="0" r="1" gradientTransform="matrix(390 366 -370 394 440 245)" gradientUnits="userSpaceOnUse"><stop stop-color="#d9afff"/><stop offset=".09" stop-color="#873aff"/><stop offset=".25" stop-color="#351083"/><stop offset=".57" stop-color="#16093a"/><stop offset=".8" stop-color="#09051b"/><stop offset="1" stop-color="#03030a"/></radialGradient>
+ <linearGradient id="edge" x1="142" x2="756" y1="175" y2="710" gradientUnits="userSpaceOnUse"><stop stop-color="#edceff"/><stop offset=".18" stop-color="#9e43ff"/><stop offset=".55" stop-color="#5522ca" stop-opacity=".16"/><stop offset=".85" stop-color="#7c32fb"/><stop offset="1" stop-color="#eac4ff"/></linearGradient>
+ <linearGradient id="ring" x1="90" x2="1280" y1="494" y2="662" gradientUnits="userSpaceOnUse"><stop stop-color="#6828f3" stop-opacity="0"/><stop offset=".18" stop-color="#b954ff"/><stop offset=".38" stop-color="#f0caff"/><stop offset=".52" stop-color="#7627ff"/><stop offset=".73" stop-color="#a53fff"/><stop offset="1" stop-color="#762aff" stop-opacity="0"/></linearGradient>
+ <linearGradient id="floor" x1="642" x2="642" y1="856" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#5922ca" stop-opacity="0"/><stop offset=".4" stop-color="#6725e8" stop-opacity=".23"/><stop offset="1" stop-color="#05030d"/></linearGradient>
+ <filter id="blur" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="34"/></filter>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7" result="b"/><feColorMatrix in="b" values="1 0 0 0 .3 0 1 0 0 .05 0 0 1 0 .8 0 0 0 1 0"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".74" numOctaves="3" seed="13"/><feColorMatrix values=".4 0 0 0 .2 0 .3 0 0 .1 0 0 .6 0 .3 0 0 0 .12 0"/></filter>
+ <clipPath id="planet"><circle cx="432" cy="452" r="414"/></clipPath>
+ <pattern id="stars" width="230" height="190" patternUnits="userSpaceOnUse"><circle cx="17" cy="28" r="1.2" fill="#fff"/><circle cx="110" cy="60" r=".8" fill="#d9baff"/><circle cx="186" cy="17" r="1" fill="#fff"/><circle cx="64" cy="148" r=".8" fill="#b98aff"/><circle cx="204" cy="132" r="1.1" fill="#e9ddff"/><circle cx="145" cy="176" r=".7" fill="#fff"/></pattern>
+</defs>
+<path fill="url(#space)" d="M0 0h1920v1080H0z"/>
+<ellipse cx="612" cy="744" rx="710" ry="328" fill="url(#nebula)" filter="url(#blur)"/>
+<path fill="url(#stars)" opacity=".77" d="M0 0h1920v1080H0z"/>
+<g opacity=".52" filter="url(#blur)"><path stroke="#7128ef" stroke-width="40" d="M750 496c340-215 666-185 1032-330"/><path stroke="#32126e" stroke-width="80" d="M115 902c296-231 715-133 1081-274"/></g>
+<!-- Saturn's rings behind the planet -->
+<g transform="rotate(-14 674 510)" filter="url(#glow)" opacity=".95"><ellipse cx="675" cy="510" rx="795" ry="194" stroke="url(#ring)" stroke-width="15"/><ellipse cx="675" cy="510" rx="840" ry="213" stroke="url(#ring)" stroke-opacity=".55" stroke-width="3"/><ellipse cx="675" cy="510" rx="742" ry="173" stroke="#a342ff" stroke-opacity=".62" stroke-width="5"/><ellipse cx="675" cy="510" rx="890" ry="229" stroke="#5f24e9" stroke-opacity=".5" stroke-width="2"/></g>
+<!-- Planet body -->
+<circle cx="432" cy="452" r="421" fill="#321078" opacity=".22" filter="url(#blur)"/>
+<circle cx="432" cy="452" r="414" fill="url(#p)" stroke="url(#edge)" stroke-width="3"/>
+<g clip-path="url(#planet)" opacity=".7">
+ <path d="M42 170c130 50 258 24 371-12 128-41 258-30 425 28M22 218c151 63 281 30 400-9 139-45 273-31 454 35M15 287c172 56 281 38 414-4 131-42 279-35 444 27M17 350c169 35 296 40 432-3 127-39 263-36 430 13M18 435c168-12 310 42 443 5 138-38 257-30 416-3M21 505c154-27 300 35 433 12 145-25 266-14 420 15M48 584c130-37 280 23 418 17 150-7 255 0 383 34M92 662c112-42 254 8 379 19 147 13 227 21 337 53" stroke="#c38cff" stroke-opacity=".19" stroke-width="17"/>
+ <path d="M80 152c124 41 255 14 362-19 129-40 269-34 393 6M47 321c168 36 292 39 418-4 140-47 280-22 425 15M35 470c165-17 296 41 435 12 143-30 264-11 413 7M69 632c132-34 260 3 399 19 153 17 243 22 348 49" stroke="#f1dfff" stroke-opacity=".1" stroke-width="5"/>
+ <g fill="#10072e" fill-opacity=".5"><ellipse cx="248" cy="260" rx="28" ry="12" transform="rotate(-18 248 260)"/><ellipse cx="470" cy="194" rx="47" ry="17" transform="rotate(-11 470 194)"/><ellipse cx="622" cy="322" rx="34" ry="12" transform="rotate(13 622 322)"/><ellipse cx="301" cy="486" rx="42" ry="15" transform="rotate(14 301 486)"/><ellipse cx="547" cy="548" rx="56" ry="19" transform="rotate(-15 547 548)"/><ellipse cx="376" cy="680" rx="31" ry="12" transform="rotate(6 376 680)"/><ellipse cx="161" cy="394" rx="24" ry="9" transform="rotate(-23 161 394)"/></g>
+ <g fill="none" stroke="#e2c9ff" stroke-opacity=".22"><circle cx="248" cy="260" r="28"/><circle cx="470" cy="194" r="47"/><circle cx="622" cy="322" r="34"/><circle cx="301" cy="486" r="42"/><circle cx="547" cy="548" r="56"/><circle cx="376" cy="680" r="31"/></g>
+ <path fill="url(#planet)" d="M0 0h900v900H0z" filter="url(#grain)" opacity=".2"/>
+</g>
+<circle cx="432" cy="452" r="412" stroke="#e0bbff" stroke-opacity=".4" stroke-width="2"/>
+<circle cx="432" cy="452" r="428" stroke="#984aff" stroke-opacity=".18" stroke-width="1"/>
+<!-- Front arc of the rings -->
+<g transform="rotate(-14 675 512)" filter="url(#glow)" opacity=".92"><path d="M-120 510c130 125 390 205 795 204 452-1 765-88 931-198" stroke="url(#ring)" stroke-width="18"/><path d="M-102 534c184 130 455 199 790 191 425-9 719-83 901-184" stroke="#8e31ff" stroke-opacity=".62" stroke-width="4"/><path d="M-50 482c190 71 365 109 690 104 401-6 691-63 925-131" stroke="#dc9cff" stroke-opacity=".45" stroke-width="3"/></g>
+<!-- Distant station silhouette -->
+<g opacity=".8" stroke="#6f35cf" stroke-width="3" fill="#070411"><path d="M0 782h188l64 20 46 4 28 20v18H0z"/><path d="m56 783 18-92 22-53 20 2 21 60 15 84M84 639l13-112 16-34 14 31 14 118M42 687h116M87 562l26-38 24 35M0 846h365M0 873h511"/><path d="M52 823h94M194 823h73M93 789l7-87 9-9 10 9 11 87"/></g>
+<g fill="#bc79ff" filter="url(#glow)"><path d="M0 825h330v3H0z"/><path d="M0 876h410v2H0z"/><circle cx="111" cy="646" r="4"/><circle cx="114" cy="540" r="3"/><circle cx="225" cy="801" r="3"/></g>
+<!-- Horizon and reflected violet light -->
+<path fill="url(#floor)" d="M0 835c250 32 425 9 614-13 279-32 508 13 754 6 231-7 381-43 552-16v268H0z"/>
+<path stroke="#a75aff" stroke-opacity=".42" stroke-width="2" d="M0 842c250 30 433 2 622-18 281-29 506 19 754 10 234-9 380-45 544-20"/>
+<g fill="#fff" filter="url(#glow)"><circle cx="890" cy="837" r="4"/><circle cx="1538" cy="162" r="2"/><circle cx="1274" cy="354" r="2"/><circle cx="1013" cy="85" r="2"/><circle cx="1746" cy="723" r="2"/></g>
+</svg>
